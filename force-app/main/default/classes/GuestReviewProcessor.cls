@@ -7,8 +7,7 @@ public class GuestReviewProcessor {
     public static List<GuestReviewResponse> processReviews(List<GuestReviewRequest> requests){
 
         GuestReviewResponse response = new GuestReviewResponse();
-        
-        
+        //comments
         //TO-DO Insert Guest_Review__c record with contact (Contact__c), experience (Experience__c), rating (Rating__c), and review (Comments__c) variables in the processReviews method
         
         //TO-DO Add exception handling code with a try-catch block
